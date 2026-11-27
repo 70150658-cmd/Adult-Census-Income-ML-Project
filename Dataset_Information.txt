@@ -1,0 +1,19 @@
+Dataset: Adult Census Income (also known as the Census Income dataset)
+Source: UCI Machine Learning Repository
+Official dataset page: https://archive.ics.uci.edu/dataset/2/adult
+
+Files included in Adult_Census_Income_Dataset.zip:
+- adult.data
+- adult.test
+- adult.names
+- old.adult.names
+- Index
+
+Project target variable: income
+Target classes used in the project:
+- <=50K
+- >50K
+
+The project combines the supplied training and test data files for its experiment, then cleans and prepares the records before model training. The cleaned working dataset reported in the project contains 48,790 rows and 15 columns (14 input features and 1 target column).
+
+Please retain the original archive unchanged. Refer to the notebook for the exact loading and preprocessing steps.
